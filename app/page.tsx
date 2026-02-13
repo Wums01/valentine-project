@@ -137,10 +137,6 @@ export default function Page() {
 
           <h1 style={{ margin: 0, fontSize: 28 }}>Will you be my Valentine?</h1>
 
-          <p style={{ marginTop: 10, color: "rgba(255,255,255,0.75)" }}>
-            Answer carefully… my village people are watching 👀
-          </p>
-
           {showAreYouSure && (
             <p style={{ marginTop: 10, fontWeight: 900, color: "#ff4d88" }}>
               Are you sure?
@@ -237,33 +233,18 @@ export default function Page() {
               />
 
               <h1
-                style={{
-                  fontSize: 42,
-                  fontWeight: 950,
-                  letterSpacing: -1,
-                  background: "linear-gradient(90deg, #ff2e7a, #b300ff)",
-                  WebkitBackgroundClip: "text",
-                  WebkitTextFillColor: "transparent",
-                  margin: "8px 0 12px",
-                }}
-              >
-                Omooo you said YES?!
+                    style={{
+                      fontSize: 42,
+                      fontWeight: 950,
+                      letterSpacing: -1,
+                      background: "linear-gradient(90deg, #ff2e7a, #b300ff)",
+                      WebkitBackgroundClip: "text",
+                      WebkitTextFillColor: "transparent",
+                      margin: "8px 0 12px",
+                    }}
+                  >
+                    Yayyyyyy My Val 💖
               </h1>
-
-              <p
-                style={{
-                  fontSize: 18,
-                  color: "rgba(255,255,255,0.88)",
-                  margin: 0,
-                  lineHeight: 1.6,
-                }}
-              >
-                You just made my heart beat louder.
-                <br />
-                Valentine’s is officially confirmed.
-                <br />
-                No refunds. No exchange.
-              </p>
             </div>
           </div>
         </div>
